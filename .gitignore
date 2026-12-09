@@ -1,0 +1,29 @@
+# Bytecode / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Datos locales de ejecución, base de datos y credenciales
+data/*.db
+data/*.db-journal
+data/*.sqlite
+data/*.sqlite3
+data/google_credentials.json
+
+# Archivos subidos en el aula local
+uploads/materials/*
+uploads/submissions/*
+!uploads/materials/.gitkeep
+!uploads/submissions/.gitkeep
+
+# Variables de entorno y editor
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
